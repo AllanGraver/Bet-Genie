@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "analysisDateSource": "environment",
   "period": {
-    "from": "2026-11-27",
-    "to": "2026-12-03",
+    "from": "2026-11-28",
+    "to": "2026-12-04",
     "days": 7
   },
-  "updatedAt": "2026-11-27T16:44:14.024Z",
+  "updatedAt": "2026-11-28T15:36:35.336Z",
   "oddsConfiguration": {
     "provider": "TheRundown",
     "bookmaker": "Unibet",
@@ -19,10 +19,10 @@
       3
     ],
     "mainLineOnly": false,
-    "enrichedAt": "2026-11-27T16:44:14.024Z",
+    "enrichedAt": "2026-11-28T15:36:35.336Z",
     "keyConfigured": false
   },
-  "totalMatches": 89,
+  "totalMatches": 88,
   "foundLeagues": [
     {
       "slug": "superliga",
@@ -122,7 +122,7 @@
       },
       "csvRows": 922,
       "csvFiles": 3,
-      "periodMatches": 9
+      "periodMatches": 8
     },
     {
       "slug": "eliteserien",
@@ -147,7 +147,7 @@
       },
       "csvRows": 722,
       "csvFiles": 3,
-      "periodMatches": 8
+      "periodMatches": 9
     },
     {
       "slug": "eredivisie",
@@ -222,7 +222,7 @@
       },
       "csvRows": 1140,
       "csvFiles": 3,
-      "periodMatches": 20
+      "periodMatches": 19
     },
     {
       "slug": "serie-a",
@@ -562,7 +562,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     }
   ],
@@ -860,7 +860,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -1171,7 +1171,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -1438,7 +1438,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -1704,7 +1704,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -2001,7 +2001,274 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
+      }
+    },
+    {
+      "fixtureId": null,
+      "leagueSlug": "eredivisie",
+      "leagueName": "Eredivisie",
+      "apiLeagueId": 88,
+      "season": 2026,
+      "date": "2026-12-04",
+      "time": "20:00",
+      "home": "Telstar",
+      "away": "Groningen",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
+      "historyReady": true,
+      "preCriteria": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "preScore": 79.5,
+      "metrics": {
+        "homeAvg": 1.6,
+        "awayAvg": 1.8,
+        "hScored": 4,
+        "aScored": 5,
+        "homeOver15": 1,
+        "awayOver15": 1,
+        "homeBtts": 0.8,
+        "awayBtts": 1,
+        "recentBtts": 0.9,
+        "h2hOver15": 1,
+        "h2hCount": 2
+      },
+      "homeForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-09-06",
+          "time": "14:30",
+          "home": "Telstar",
+          "away": "Cambuur",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "16:45",
+          "home": "Telstar",
+          "away": "Ajax",
+          "homeScore": 0,
+          "awayScore": 4,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-14",
+          "time": "20:00",
+          "home": "Telstar",
+          "away": "Sparta R.",
+          "homeScore": 1,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-08",
+          "time": "16:30",
+          "home": "NEC Nijmegen",
+          "away": "Telstar",
+          "homeScore": 1,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-05-17",
+          "time": "14:30",
+          "home": "Volendam",
+          "away": "Telstar",
+          "homeScore": 1,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-09-06",
+          "time": "12:15",
+          "home": "Groningen",
+          "away": "Twente",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-28",
+          "time": "20:00",
+          "home": "Groningen",
+          "away": "Fortuna Sittard",
+          "homeScore": 2,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-23",
+          "time": "14:30",
+          "home": "PSV",
+          "away": "Groningen",
+          "homeScore": 5,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-16",
+          "time": "12:15",
+          "home": "ADO Den Haag",
+          "away": "Groningen",
+          "homeScore": 1,
+          "awayScore": 4,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-08-09",
+          "time": "14:30",
+          "home": "Groningen",
+          "away": "Utrecht",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+        }
+      ],
+      "score": 83.2,
+      "passed": false,
+      "passedCount": 4,
+      "criteria": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "h2h": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-04-04",
+          "time": "18:45",
+          "home": "Telstar",
+          "away": "Groningen",
+          "homeScore": 0,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2025-09-20",
+          "time": "18:45",
+          "home": "Groningen",
+          "away": "Telstar",
+          "homeScore": 2,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+        }
+      ],
+      "dataQuality": "limited",
+      "sources": {
+        "history": [
+          "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
+          "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+        ],
+        "h2h": "CSV"
+      },
+      "oddsConfiguration": {
+        "source": "external-link",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "rundownSupported": false,
+        "rundownSportId": null,
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet"
+      },
+      "oddsStatus": "external-link",
+      "oddsSource": null,
+      "bookmaker": "Unibet",
+      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+      "fallbackOddsLabel": "Find odds hos Unibet",
+      "odds": {
+        "available": false,
+        "status": "league-not-supported",
+        "reason": "Ligaen har ikke et verificeret TheRundown sport ID.",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "market": "Over 1,5 mål",
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet",
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -2327,274 +2594,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
-      }
-    },
-    {
-      "fixtureId": null,
-      "leagueSlug": "eredivisie",
-      "leagueName": "Eredivisie",
-      "apiLeagueId": 88,
-      "season": 2026,
-      "date": "2026-11-27",
-      "time": "20:00",
-      "home": "Groningen",
-      "away": "Willem II",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
-      "historyReady": true,
-      "preCriteria": [
-        true,
-        true,
-        true,
-        true
-      ],
-      "preScore": 77.5,
-      "metrics": {
-        "homeAvg": 1.8,
-        "awayAvg": 1.4,
-        "hScored": 5,
-        "aScored": 4,
-        "homeOver15": 1,
-        "awayOver15": 1,
-        "homeBtts": 1,
-        "awayBtts": 0.8,
-        "recentBtts": 0.9,
-        "h2hOver15": 1,
-        "h2hCount": 2
-      },
-      "homeForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-09-06",
-          "time": "12:15",
-          "home": "Groningen",
-          "away": "Twente",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-28",
-          "time": "20:00",
-          "home": "Groningen",
-          "away": "Fortuna Sittard",
-          "homeScore": 2,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-23",
-          "time": "14:30",
-          "home": "PSV",
-          "away": "Groningen",
-          "homeScore": 5,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-16",
-          "time": "12:15",
-          "home": "ADO Den Haag",
-          "away": "Groningen",
-          "homeScore": 1,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-09",
-          "time": "14:30",
-          "home": "Groningen",
-          "away": "Utrecht",
-          "homeScore": 2,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        }
-      ],
-      "awayForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "21:00",
-          "home": "Willem II",
-          "away": "Excelsior",
-          "homeScore": 0,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-30",
-          "time": "14:30",
-          "home": "Willem II",
-          "away": "Heerenveen",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-15",
-          "time": "16:30",
-          "home": "Willem II",
-          "away": "NEC Nijmegen",
-          "homeScore": 1,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-08-08",
-          "time": "18:45",
-          "home": "Go Ahead Eagles",
-          "away": "Willem II",
-          "homeScore": 4,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-05-23",
-          "time": "16:30",
-          "home": "Volendam",
-          "away": "Willem II",
-          "homeScore": 1,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
-        }
-      ],
-      "score": 81.5,
-      "passed": false,
-      "passedCount": 4,
-      "criteria": [
-        true,
-        false,
-        true,
-        true,
-        true
-      ],
-      "h2h": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2025-02-15",
-          "time": "21:00",
-          "home": "Willem II",
-          "away": "Groningen",
-          "homeScore": 1,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2024-2025 Eredivisie Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2024-11-30",
-          "time": "18:45",
-          "home": "Groningen",
-          "away": "Willem II",
-          "homeScore": 2,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2024-2025 Eredivisie Scores & Fixtures.csv"
-        }
-      ],
-      "dataQuality": "limited",
-      "sources": {
-        "history": [
-          "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
-          "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
-        ],
-        "h2h": "CSV"
-      },
-      "oddsConfiguration": {
-        "source": "external-link",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "rundownSupported": false,
-        "rundownSportId": null,
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet"
-      },
-      "oddsStatus": "external-link",
-      "oddsSource": null,
-      "bookmaker": "Unibet",
-      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-      "fallbackOddsLabel": "Find odds hos Unibet",
-      "odds": {
-        "available": false,
-        "status": "league-not-supported",
-        "reason": "Ligaen har ikke et verificeret TheRundown sport ID.",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "market": "Over 1,5 mål",
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -2890,7 +2890,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -3187,7 +3187,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -3453,7 +3453,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -3749,7 +3749,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -4030,7 +4030,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -4326,7 +4326,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -4593,7 +4593,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -4904,7 +4904,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -5201,7 +5201,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -5498,7 +5498,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -5794,7 +5794,318 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
+      }
+    },
+    {
+      "fixtureId": null,
+      "leagueSlug": "eliteserien",
+      "leagueName": "Eliteserien",
+      "apiLeagueId": 103,
+      "season": 2026,
+      "date": "2026-12-04",
+      "time": "19:00",
+      "home": "Molde",
+      "away": "Viking",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "CSV:2026 Eliteserien Scores & Fixtures.csv",
+      "historyReady": true,
+      "preCriteria": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "preScore": 85,
+      "metrics": {
+        "homeAvg": 2.3,
+        "awayAvg": 1.6,
+        "hScored": 5,
+        "aScored": 5,
+        "homeOver15": 1,
+        "awayOver15": 1,
+        "homeBtts": 0.8,
+        "awayBtts": 0.8,
+        "recentBtts": 0.8,
+        "h2hOver15": 0.4,
+        "h2hCount": 5
+      },
+      "homeForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-09-06",
+          "time": "17:00",
+          "home": "Molde",
+          "away": "KFUM Oslo",
+          "homeScore": 2,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "17:00",
+          "home": "Vålerenga",
+          "away": "Molde",
+          "homeScore": 3,
+          "awayScore": 4,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-16",
+          "time": "17:00",
+          "home": "Molde",
+          "away": "Tromsø",
+          "homeScore": 3,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-09",
+          "time": "19:15",
+          "home": "Kristiansund",
+          "away": "Molde",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-02",
+          "time": "17:00",
+          "home": "Molde",
+          "away": "Sarpsborg 08",
+          "homeScore": 3,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-09-04",
+          "time": "21:00",
+          "home": "Sandefjord",
+          "away": "Viking",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "17:00",
+          "home": "Viking",
+          "away": "Aalesund",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-14",
+          "time": "19:00",
+          "home": "Rosenborg",
+          "away": "Viking",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-08",
+          "time": "16:00",
+          "home": "Viking",
+          "away": "Sarpsborg 08",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-08-01",
+          "time": "18:00",
+          "home": "Start",
+          "away": "Viking",
+          "homeScore": 0,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        }
+      ],
+      "score": 75.8,
+      "passed": false,
+      "passedCount": 4,
+      "criteria": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "h2h": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-03-21",
+          "time": "18:00",
+          "home": "Viking",
+          "away": "Molde",
+          "homeScore": 4,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2025-09-21",
+          "time": "19:15",
+          "home": "Viking",
+          "away": "Molde",
+          "homeScore": 1,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2025 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2025-06-01",
+          "time": "19:15",
+          "home": "Molde",
+          "away": "Viking",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2024-07-28",
+          "time": "19:15",
+          "home": "Viking",
+          "away": "Molde",
+          "homeScore": 1,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2024 Eliteserien Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2024-06-02",
+          "time": "14:30",
+          "home": "Molde",
+          "away": "Viking",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2024 Eliteserien Scores & Fixtures.csv"
+        }
+      ],
+      "dataQuality": "complete",
+      "sources": {
+        "history": [
+          "CSV:2026 Eliteserien Scores & Fixtures.csv"
+        ],
+        "h2h": "CSV"
+      },
+      "oddsConfiguration": {
+        "source": "external-link",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "rundownSupported": false,
+        "rundownSportId": null,
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet"
+      },
+      "oddsStatus": "external-link",
+      "oddsSource": null,
+      "bookmaker": "Unibet",
+      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+      "fallbackOddsLabel": "Find odds hos Unibet",
+      "odds": {
+        "available": false,
+        "status": "below-score-threshold",
+        "reason": "Kampens score er under grænsen på 80.",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "market": "Over 1,5 mål",
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet",
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -6090,7 +6401,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -6387,7 +6698,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -6683,7 +6994,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -6979,7 +7290,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -7275,7 +7586,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -7571,7 +7882,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -7806,7 +8117,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -8102,7 +8413,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -8398,7 +8709,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -8694,7 +9005,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -9005,7 +9316,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -9256,7 +9567,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -9553,7 +9864,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -9819,7 +10130,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -10115,304 +10426,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
-      }
-    },
-    {
-      "fixtureId": null,
-      "leagueSlug": "bundesliga",
-      "leagueName": "Bundesliga",
-      "apiLeagueId": 78,
-      "season": 2026,
-      "date": "2026-11-27",
-      "time": "20:30",
-      "home": "Werder Bremen",
-      "away": "Gladbach",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv",
-      "historyReady": true,
-      "preCriteria": [
-        true,
-        false,
-        true,
-        false
-      ],
-      "preScore": 61.5,
-      "metrics": {
-        "homeAvg": 1.4,
-        "awayAvg": 1.3,
-        "hScored": 4,
-        "aScored": 3,
-        "homeOver15": 1,
-        "awayOver15": 1,
-        "homeBtts": 0.8,
-        "awayBtts": 0.4,
-        "recentBtts": 0.6000000000000001,
-        "h2hOver15": 1,
-        "h2hCount": 4
-      },
-      "homeForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-19",
-          "time": "15:30",
-          "home": "Werder Bremen",
-          "away": "Augsburg",
-          "homeScore": 3,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-12",
-          "time": "18:30",
-          "home": "Köln",
-          "away": "Werder Bremen",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:30",
-          "home": "Werder Bremen",
-          "away": "RB Leipzig",
-          "homeScore": 3,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-08-30",
-          "time": "15:30",
-          "home": "Freiburg",
-          "away": "Werder Bremen",
-          "homeScore": 4,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-05-16",
-          "time": "15:30",
-          "home": "Werder Bremen",
-          "away": "Dortmund",
-          "homeScore": 0,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-        }
-      ],
-      "awayForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-19",
-          "time": "15:30",
-          "home": "Gladbach",
-          "away": "Mainz 05",
-          "homeScore": 3,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-12",
-          "time": "15:30",
-          "home": "Freiburg",
-          "away": "Gladbach",
-          "homeScore": 5,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:30",
-          "home": "Gladbach",
-          "away": "Elversberg",
-          "homeScore": 3,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-08-29",
-          "time": "15:30",
-          "home": "RB Leipzig",
-          "away": "Gladbach",
-          "homeScore": 3,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-05-16",
-          "time": "15:30",
-          "home": "Gladbach",
-          "away": "Hoffenheim",
-          "homeScore": 4,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-        }
-      ],
-      "score": 68.8,
-      "passed": false,
-      "passedCount": 2,
-      "criteria": [
-        true,
-        false,
-        false,
-        true,
-        false
-      ],
-      "h2h": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-01-31",
-          "time": "15:30",
-          "home": "Werder Bremen",
-          "away": "Gladbach",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2025-09-14",
-          "time": "17:30",
-          "home": "Gladbach",
-          "away": "Werder Bremen",
-          "homeScore": 0,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2025-03-15",
-          "time": "15:30",
-          "home": "Werder Bremen",
-          "away": "Gladbach",
-          "homeScore": 2,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2024-2025 Bundesliga Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2024-11-03",
-          "time": "17:30",
-          "home": "Gladbach",
-          "away": "Werder Bremen",
-          "homeScore": 4,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2024-2025 Bundesliga Scores & Fixtures.csv"
-        }
-      ],
-      "dataQuality": "limited",
-      "sources": {
-        "history": [
-          "CSV:2026-2027 Bundesliga Scores & Fixtures.csv",
-          "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-        ],
-        "h2h": "CSV"
-      },
-      "oddsConfiguration": {
-        "source": "therundown",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "rundownSupported": true,
-        "rundownSportId": 13,
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet"
-      },
-      "oddsStatus": "external-link",
-      "oddsSource": null,
-      "bookmaker": "Unibet",
-      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-      "fallbackOddsLabel": "Find odds hos Unibet",
-      "odds": {
-        "available": false,
-        "status": "below-score-threshold",
-        "reason": "Kampens score er under grænsen på 80.",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "market": "Over 1,5 mål",
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -10708,7 +10722,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -11019,7 +11033,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -11375,7 +11389,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -11671,7 +11685,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -11967,7 +11981,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -12278,7 +12292,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -12589,7 +12603,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -12885,7 +12899,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -13151,7 +13165,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -13447,7 +13461,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -13788,7 +13802,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -14054,7 +14068,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -14291,7 +14305,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -14542,7 +14556,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -14823,7 +14837,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -15134,7 +15148,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -15385,303 +15399,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
-      }
-    },
-    {
-      "fixtureId": null,
-      "leagueSlug": "premier-league",
-      "leagueName": "Premier League",
-      "apiLeagueId": 39,
-      "season": 2026,
-      "date": "2026-11-27",
-      "time": "20:00 (21:00)",
-      "home": "Nottingham",
-      "away": "Chelsea",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-      "historyReady": true,
-      "preCriteria": [
-        true,
-        false,
-        false,
-        false
-      ],
-      "preScore": 55.5,
-      "metrics": {
-        "homeAvg": 1.6,
-        "awayAvg": 1.5,
-        "hScored": 2,
-        "aScored": 4,
-        "homeOver15": 0.4,
-        "awayOver15": 1,
-        "homeBtts": 0.4,
-        "awayBtts": 0.8,
-        "recentBtts": 0.6000000000000001,
-        "h2hOver15": 0.75,
-        "h2hCount": 4
-      },
-      "homeForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-19",
-          "time": "17:30 (18:30)",
-          "home": "Nottingham",
-          "away": "Coventry City",
-          "homeScore": 0,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-12",
-          "time": "15:00 (16:00)",
-          "home": "Aston Villa",
-          "away": "Nottingham",
-          "homeScore": 1,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:00 (16:00)",
-          "home": "Nottingham",
-          "away": "Tottenham",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-29",
-          "time": "12:30 (13:30)",
-          "home": "Liverpool",
-          "away": "Nottingham",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-22",
-          "time": "15:00 (16:00)",
-          "home": "Nottingham",
-          "away": "Leeds United",
-          "homeScore": 0,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "awayForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-18",
-          "time": "20:00 (21:00)",
-          "home": "Brentford",
-          "away": "Chelsea",
-          "homeScore": 3,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-12",
-          "time": "15:00 (16:00)",
-          "home": "Chelsea",
-          "away": "Hull City",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-06",
-          "time": "16:30 (17:30)",
-          "home": "Arsenal",
-          "away": "Chelsea",
-          "homeScore": 2,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-30",
-          "time": "14:00 (15:00)",
-          "home": "Chelsea",
-          "away": "Brighton",
-          "homeScore": 4,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-24",
-          "time": "20:00 (21:00)",
-          "home": "Fulham",
-          "away": "Chelsea",
-          "homeScore": 2,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "score": 59.2,
-      "passed": false,
-      "passedCount": 1,
-      "criteria": [
-        true,
-        false,
-        false,
-        false,
-        false
-      ],
-      "h2h": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-05-04",
-          "time": "15:00 (16:00)",
-          "home": "Chelsea",
-          "away": "Nottingham",
-          "homeScore": 1,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2025-10-18",
-          "time": "12:30 (13:30)",
-          "home": "Nottingham",
-          "away": "Chelsea",
-          "homeScore": 0,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2025-05-25",
-          "time": "16:00 (17:00)",
-          "home": "Nottingham",
-          "away": "Chelsea",
-          "homeScore": 0,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2024-10-06",
-          "time": "14:00 (15:00)",
-          "home": "Chelsea",
-          "away": "Nottingham",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "dataQuality": "limited",
-      "sources": {
-        "history": [
-          "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        ],
-        "h2h": "CSV"
-      },
-      "oddsConfiguration": {
-        "source": "therundown",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "rundownSupported": true,
-        "rundownSportId": 11,
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet"
-      },
-      "oddsStatus": "external-link",
-      "oddsSource": null,
-      "bookmaker": "Unibet",
-      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-      "fallbackOddsLabel": "Find odds hos Unibet",
-      "odds": {
-        "available": false,
-        "status": "below-score-threshold",
-        "reason": "Kampens score er under grænsen på 80.",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "market": "Over 1,5 mål",
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -15916,7 +15634,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -16197,7 +15915,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -16493,7 +16211,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -16789,7 +16507,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -17085,7 +16803,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -17351,7 +17069,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -17647,7 +17365,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -17958,7 +17676,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -18224,7 +17942,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -18490,7 +18208,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -18801,7 +18519,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -19036,7 +18754,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -19332,7 +19050,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -19567,7 +19285,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -19802,7 +19520,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -20113,7 +19831,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -20379,7 +20097,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -20675,7 +20393,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -20971,7 +20689,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -21267,7 +20985,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -21593,7 +21311,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -21828,7 +21546,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -22063,7 +21781,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -22298,7 +22016,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -22609,7 +22327,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -22905,7 +22623,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -23171,7 +22889,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -23406,7 +23124,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -23672,7 +23390,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -23953,7 +23671,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -24249,7 +23967,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -24484,7 +24202,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -24719,7 +24437,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -24954,7 +24672,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -25189,7 +24907,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     },
     {
@@ -25410,878 +25128,11 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-11-27T16:44:14.024Z"
+        "checkedAt": "2026-11-28T15:36:35.336Z"
       }
     }
   ],
   "matchesByDate": [
-    {
-      "date": "2026-11-27",
-      "totalMatches": 3,
-      "approved": [],
-      "nearMisses": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "eredivisie",
-          "leagueName": "Eredivisie",
-          "apiLeagueId": 88,
-          "season": 2026,
-          "date": "2026-11-27",
-          "time": "20:00",
-          "home": "Groningen",
-          "away": "Willem II",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            true,
-            true,
-            true,
-            true
-          ],
-          "preScore": 77.5,
-          "metrics": {
-            "homeAvg": 1.8,
-            "awayAvg": 1.4,
-            "hScored": 5,
-            "aScored": 4,
-            "homeOver15": 1,
-            "awayOver15": 1,
-            "homeBtts": 1,
-            "awayBtts": 0.8,
-            "recentBtts": 0.9,
-            "h2hOver15": 1,
-            "h2hCount": 2
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-09-06",
-              "time": "12:15",
-              "home": "Groningen",
-              "away": "Twente",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-28",
-              "time": "20:00",
-              "home": "Groningen",
-              "away": "Fortuna Sittard",
-              "homeScore": 2,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-23",
-              "time": "14:30",
-              "home": "PSV",
-              "away": "Groningen",
-              "homeScore": 5,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-16",
-              "time": "12:15",
-              "home": "ADO Den Haag",
-              "away": "Groningen",
-              "homeScore": 1,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-09",
-              "time": "14:30",
-              "home": "Groningen",
-              "away": "Utrecht",
-              "homeScore": 2,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "21:00",
-              "home": "Willem II",
-              "away": "Excelsior",
-              "homeScore": 0,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-30",
-              "time": "14:30",
-              "home": "Willem II",
-              "away": "Heerenveen",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-15",
-              "time": "16:30",
-              "home": "Willem II",
-              "away": "NEC Nijmegen",
-              "homeScore": 1,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-08-08",
-              "time": "18:45",
-              "home": "Go Ahead Eagles",
-              "away": "Willem II",
-              "homeScore": 4,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2026-05-23",
-              "time": "16:30",
-              "home": "Volendam",
-              "away": "Willem II",
-              "homeScore": 1,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
-            }
-          ],
-          "score": 81.5,
-          "passed": false,
-          "passedCount": 4,
-          "criteria": [
-            true,
-            false,
-            true,
-            true,
-            true
-          ],
-          "h2h": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2025-02-15",
-              "time": "21:00",
-              "home": "Willem II",
-              "away": "Groningen",
-              "homeScore": 1,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2024-2025 Eredivisie Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "eredivisie",
-              "leagueName": "Eredivisie",
-              "apiLeagueId": 88,
-              "season": 2026,
-              "date": "2024-11-30",
-              "time": "18:45",
-              "home": "Groningen",
-              "away": "Willem II",
-              "homeScore": 2,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2024-2025 Eredivisie Scores & Fixtures.csv"
-            }
-          ],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
-              "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
-            ],
-            "h2h": "CSV"
-          },
-          "oddsConfiguration": {
-            "source": "external-link",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": false,
-            "rundownSportId": null,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "league-not-supported",
-            "reason": "Ligaen har ikke et verificeret TheRundown sport ID.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
-          }
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "bundesliga",
-          "leagueName": "Bundesliga",
-          "apiLeagueId": 78,
-          "season": 2026,
-          "date": "2026-11-27",
-          "time": "20:30",
-          "home": "Werder Bremen",
-          "away": "Gladbach",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            true,
-            false,
-            true,
-            false
-          ],
-          "preScore": 61.5,
-          "metrics": {
-            "homeAvg": 1.4,
-            "awayAvg": 1.3,
-            "hScored": 4,
-            "aScored": 3,
-            "homeOver15": 1,
-            "awayOver15": 1,
-            "homeBtts": 0.8,
-            "awayBtts": 0.4,
-            "recentBtts": 0.6000000000000001,
-            "h2hOver15": 1,
-            "h2hCount": 4
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "15:30",
-              "home": "Werder Bremen",
-              "away": "Augsburg",
-              "homeScore": 3,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "18:30",
-              "home": "Köln",
-              "away": "Werder Bremen",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:30",
-              "home": "Werder Bremen",
-              "away": "RB Leipzig",
-              "homeScore": 3,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-08-30",
-              "time": "15:30",
-              "home": "Freiburg",
-              "away": "Werder Bremen",
-              "homeScore": 4,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-05-16",
-              "time": "15:30",
-              "home": "Werder Bremen",
-              "away": "Dortmund",
-              "homeScore": 0,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "15:30",
-              "home": "Gladbach",
-              "away": "Mainz 05",
-              "homeScore": 3,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "15:30",
-              "home": "Freiburg",
-              "away": "Gladbach",
-              "homeScore": 5,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:30",
-              "home": "Gladbach",
-              "away": "Elversberg",
-              "homeScore": 3,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-08-29",
-              "time": "15:30",
-              "home": "RB Leipzig",
-              "away": "Gladbach",
-              "homeScore": 3,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-05-16",
-              "time": "15:30",
-              "home": "Gladbach",
-              "away": "Hoffenheim",
-              "homeScore": 4,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-            }
-          ],
-          "score": 68.8,
-          "passed": false,
-          "passedCount": 2,
-          "criteria": [
-            true,
-            false,
-            false,
-            true,
-            false
-          ],
-          "h2h": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2026-01-31",
-              "time": "15:30",
-              "home": "Werder Bremen",
-              "away": "Gladbach",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2025-09-14",
-              "time": "17:30",
-              "home": "Gladbach",
-              "away": "Werder Bremen",
-              "homeScore": 0,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2025-03-15",
-              "time": "15:30",
-              "home": "Werder Bremen",
-              "away": "Gladbach",
-              "homeScore": 2,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2024-2025 Bundesliga Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "bundesliga",
-              "leagueName": "Bundesliga",
-              "apiLeagueId": 78,
-              "season": 2026,
-              "date": "2024-11-03",
-              "time": "17:30",
-              "home": "Gladbach",
-              "away": "Werder Bremen",
-              "homeScore": 4,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2024-2025 Bundesliga Scores & Fixtures.csv"
-            }
-          ],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Bundesliga Scores & Fixtures.csv",
-              "CSV:2025-2026 Bundesliga Scores & Fixtures.csv"
-            ],
-            "h2h": "CSV"
-          },
-          "oddsConfiguration": {
-            "source": "therundown",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": true,
-            "rundownSportId": 13,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "below-score-threshold",
-            "reason": "Kampens score er under grænsen på 80.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
-          }
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-11-27",
-          "time": "20:00 (21:00)",
-          "home": "Nottingham",
-          "away": "Chelsea",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            true,
-            false,
-            false,
-            false
-          ],
-          "preScore": 55.5,
-          "metrics": {
-            "homeAvg": 1.6,
-            "awayAvg": 1.5,
-            "hScored": 2,
-            "aScored": 4,
-            "homeOver15": 0.4,
-            "awayOver15": 1,
-            "homeBtts": 0.4,
-            "awayBtts": 0.8,
-            "recentBtts": 0.6000000000000001,
-            "h2hOver15": 0.75,
-            "h2hCount": 4
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "17:30 (18:30)",
-              "home": "Nottingham",
-              "away": "Coventry City",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "15:00 (16:00)",
-              "home": "Aston Villa",
-              "away": "Nottingham",
-              "homeScore": 1,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:00 (16:00)",
-              "home": "Nottingham",
-              "away": "Tottenham",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-29",
-              "time": "12:30 (13:30)",
-              "home": "Liverpool",
-              "away": "Nottingham",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-22",
-              "time": "15:00 (16:00)",
-              "home": "Nottingham",
-              "away": "Leeds United",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-18",
-              "time": "20:00 (21:00)",
-              "home": "Brentford",
-              "away": "Chelsea",
-              "homeScore": 3,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "15:00 (16:00)",
-              "home": "Chelsea",
-              "away": "Hull City",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-06",
-              "time": "16:30 (17:30)",
-              "home": "Arsenal",
-              "away": "Chelsea",
-              "homeScore": 2,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-30",
-              "time": "14:00 (15:00)",
-              "home": "Chelsea",
-              "away": "Brighton",
-              "homeScore": 4,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-24",
-              "time": "20:00 (21:00)",
-              "home": "Fulham",
-              "away": "Chelsea",
-              "homeScore": 2,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "score": 59.2,
-          "passed": false,
-          "passedCount": 1,
-          "criteria": [
-            true,
-            false,
-            false,
-            false,
-            false
-          ],
-          "h2h": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-05-04",
-              "time": "15:00 (16:00)",
-              "home": "Chelsea",
-              "away": "Nottingham",
-              "homeScore": 1,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-10-18",
-              "time": "12:30 (13:30)",
-              "home": "Nottingham",
-              "away": "Chelsea",
-              "homeScore": 0,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-05-25",
-              "time": "16:00 (17:00)",
-              "home": "Nottingham",
-              "away": "Chelsea",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2024-10-06",
-              "time": "14:00 (15:00)",
-              "home": "Chelsea",
-              "away": "Nottingham",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            ],
-            "h2h": "CSV"
-          },
-          "oddsConfiguration": {
-            "source": "therundown",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": true,
-            "rundownSportId": 11,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "below-score-threshold",
-            "reason": "Kampens score er under grænsen på 80.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
-          }
-        }
-      ]
-    },
     {
       "date": "2026-11-28",
       "totalMatches": 22,
@@ -26580,7 +25431,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -26891,7 +25742,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -27158,7 +26009,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -27455,7 +26306,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -27722,7 +26573,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -28033,7 +26884,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -28329,7 +27180,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -28625,7 +27476,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -28921,7 +27772,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -29218,7 +28069,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -29574,7 +28425,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -29811,7 +28662,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -30077,7 +28928,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -30343,7 +29194,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -30578,7 +29429,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -30844,7 +29695,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -31140,7 +29991,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -31466,7 +30317,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -31701,7 +30552,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -31936,7 +30787,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -32171,7 +31022,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -32392,7 +31243,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         }
       ]
@@ -32710,7 +31561,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         }
       ],
@@ -32978,7 +31829,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -33275,7 +32126,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -33601,7 +32452,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -33897,7 +32748,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -34163,7 +33014,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -34459,7 +33310,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -34740,7 +33591,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -35037,7 +33888,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -35334,7 +34185,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -35631,7 +34482,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -35927,7 +34778,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -36223,7 +35074,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -36519,7 +35370,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -36754,7 +35605,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -37050,7 +35901,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -37361,7 +36212,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -37612,7 +36463,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -37878,7 +36729,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -38174,7 +37025,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -38470,7 +37321,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -38781,7 +37632,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -39077,7 +37928,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -39373,7 +38224,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -39684,7 +38535,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -39995,7 +38846,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -40291,7 +39142,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -40632,7 +39483,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -40898,7 +39749,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -41149,7 +40000,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -41460,7 +40311,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -41711,7 +40562,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -41946,7 +40797,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -42227,7 +41078,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -42523,7 +41374,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -42819,7 +41670,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -43115,7 +41966,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -43411,7 +42262,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -43722,7 +42573,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -44033,7 +42884,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -44268,7 +43119,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -44564,7 +43415,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -44799,7 +43650,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -45110,7 +43961,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -45406,7 +44257,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -45641,7 +44492,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -45952,7 +44803,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -46218,7 +45069,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -46453,7 +45304,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -46719,7 +45570,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -47000,7 +45851,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -47296,7 +46147,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -47531,7 +46382,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         }
       ]
@@ -47819,7 +46670,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         }
       ]
@@ -48122,7 +46973,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -48418,7 +47269,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -48714,7 +47565,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -48980,7 +47831,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -49276,7 +48127,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -49542,7 +48393,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -49838,7 +48689,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -50134,7 +48985,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -50369,7 +49220,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         },
         {
@@ -50604,7 +49455,592 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-11-27T16:44:14.024Z"
+            "checkedAt": "2026-11-28T15:36:35.336Z"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "totalMatches": 2,
+      "approved": [],
+      "nearMisses": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "eredivisie",
+          "leagueName": "Eredivisie",
+          "apiLeagueId": 88,
+          "season": 2026,
+          "date": "2026-12-04",
+          "time": "20:00",
+          "home": "Telstar",
+          "away": "Groningen",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "preScore": 79.5,
+          "metrics": {
+            "homeAvg": 1.6,
+            "awayAvg": 1.8,
+            "hScored": 4,
+            "aScored": 5,
+            "homeOver15": 1,
+            "awayOver15": 1,
+            "homeBtts": 0.8,
+            "awayBtts": 1,
+            "recentBtts": 0.9,
+            "h2hOver15": 1,
+            "h2hCount": 2
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-09-06",
+              "time": "14:30",
+              "home": "Telstar",
+              "away": "Cambuur",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "16:45",
+              "home": "Telstar",
+              "away": "Ajax",
+              "homeScore": 0,
+              "awayScore": 4,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-14",
+              "time": "20:00",
+              "home": "Telstar",
+              "away": "Sparta R.",
+              "homeScore": 1,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-08",
+              "time": "16:30",
+              "home": "NEC Nijmegen",
+              "away": "Telstar",
+              "homeScore": 1,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-05-17",
+              "time": "14:30",
+              "home": "Volendam",
+              "away": "Telstar",
+              "homeScore": 1,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-09-06",
+              "time": "12:15",
+              "home": "Groningen",
+              "away": "Twente",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-28",
+              "time": "20:00",
+              "home": "Groningen",
+              "away": "Fortuna Sittard",
+              "homeScore": 2,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-23",
+              "time": "14:30",
+              "home": "PSV",
+              "away": "Groningen",
+              "homeScore": 5,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-16",
+              "time": "12:15",
+              "home": "ADO Den Haag",
+              "away": "Groningen",
+              "homeScore": 1,
+              "awayScore": 4,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-08-09",
+              "time": "14:30",
+              "home": "Groningen",
+              "away": "Utrecht",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Eredivisie Scores & Fixtures.csv"
+            }
+          ],
+          "score": 83.2,
+          "passed": false,
+          "passedCount": 4,
+          "criteria": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2026-04-04",
+              "time": "18:45",
+              "home": "Telstar",
+              "away": "Groningen",
+              "homeScore": 0,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eredivisie",
+              "leagueName": "Eredivisie",
+              "apiLeagueId": 88,
+              "season": 2026,
+              "date": "2025-09-20",
+              "time": "18:45",
+              "home": "Groningen",
+              "away": "Telstar",
+              "homeScore": 2,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Eredivisie Scores & Fixtures.csv",
+              "CSV:2025-2026 Eredivisie Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "external-link",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": false,
+            "rundownSportId": null,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "league-not-supported",
+            "reason": "Ligaen har ikke et verificeret TheRundown sport ID.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-11-28T15:36:35.336Z"
+          }
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "eliteserien",
+          "leagueName": "Eliteserien",
+          "apiLeagueId": 103,
+          "season": 2026,
+          "date": "2026-12-04",
+          "time": "19:00",
+          "home": "Molde",
+          "away": "Viking",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026 Eliteserien Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "preScore": 85,
+          "metrics": {
+            "homeAvg": 2.3,
+            "awayAvg": 1.6,
+            "hScored": 5,
+            "aScored": 5,
+            "homeOver15": 1,
+            "awayOver15": 1,
+            "homeBtts": 0.8,
+            "awayBtts": 0.8,
+            "recentBtts": 0.8,
+            "h2hOver15": 0.4,
+            "h2hCount": 5
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-09-06",
+              "time": "17:00",
+              "home": "Molde",
+              "away": "KFUM Oslo",
+              "homeScore": 2,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "17:00",
+              "home": "Vålerenga",
+              "away": "Molde",
+              "homeScore": 3,
+              "awayScore": 4,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-16",
+              "time": "17:00",
+              "home": "Molde",
+              "away": "Tromsø",
+              "homeScore": 3,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-09",
+              "time": "19:15",
+              "home": "Kristiansund",
+              "away": "Molde",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-02",
+              "time": "17:00",
+              "home": "Molde",
+              "away": "Sarpsborg 08",
+              "homeScore": 3,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-09-04",
+              "time": "21:00",
+              "home": "Sandefjord",
+              "away": "Viking",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "17:00",
+              "home": "Viking",
+              "away": "Aalesund",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-14",
+              "time": "19:00",
+              "home": "Rosenborg",
+              "away": "Viking",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-08",
+              "time": "16:00",
+              "home": "Viking",
+              "away": "Sarpsborg 08",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-08-01",
+              "time": "18:00",
+              "home": "Start",
+              "away": "Viking",
+              "homeScore": 0,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            }
+          ],
+          "score": 75.8,
+          "passed": false,
+          "passedCount": 4,
+          "criteria": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2026-03-21",
+              "time": "18:00",
+              "home": "Viking",
+              "away": "Molde",
+              "homeScore": 4,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2025-09-21",
+              "time": "19:15",
+              "home": "Viking",
+              "away": "Molde",
+              "homeScore": 1,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2025 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2025-06-01",
+              "time": "19:15",
+              "home": "Molde",
+              "away": "Viking",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2024-07-28",
+              "time": "19:15",
+              "home": "Viking",
+              "away": "Molde",
+              "homeScore": 1,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2024 Eliteserien Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "eliteserien",
+              "leagueName": "Eliteserien",
+              "apiLeagueId": 103,
+              "season": 2026,
+              "date": "2024-06-02",
+              "time": "14:30",
+              "home": "Molde",
+              "away": "Viking",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2024 Eliteserien Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "complete",
+          "sources": {
+            "history": [
+              "CSV:2026 Eliteserien Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "external-link",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": false,
+            "rundownSportId": null,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-11-28T15:36:35.336Z"
           }
         }
       ]
@@ -50654,9 +50090,9 @@
     "bookmakerId": 21,
     "market": "Over 1,5 mål",
     "threshold": 80,
-    "totalMatches": 89,
+    "totalMatches": 88,
     "candidates": 11,
-    "belowThreshold": 78,
+    "belowThreshold": 77,
     "apiEligible": 3,
     "fallbackOnly": 8,
     "available": 0,
@@ -50667,6 +50103,6 @@
     "apiErrors": 0,
     "requests": 0,
     "cacheHits": 0,
-    "updatedAt": "2026-11-27T16:44:14.024Z"
+    "updatedAt": "2026-11-28T15:36:35.336Z"
   }
 }
