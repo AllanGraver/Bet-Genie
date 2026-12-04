@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "analysisDateSource": "environment",
   "period": {
-    "from": "2026-12-03",
-    "to": "2026-12-09",
+    "from": "2026-12-04",
+    "to": "2026-12-10",
     "days": 7
   },
-  "updatedAt": "2026-12-03T07:33:01.376Z",
+  "updatedAt": "2026-12-04T14:56:13.888Z",
   "oddsConfiguration": {
     "provider": "TheRundown",
     "bookmaker": "Unibet",
@@ -19,7 +19,7 @@
       3
     ],
     "mainLineOnly": false,
-    "enrichedAt": "2026-12-03T07:33:01.376Z",
+    "enrichedAt": "2026-12-04T14:56:13.888Z",
     "keyConfigured": false
   },
   "totalMatches": 62,
@@ -562,7 +562,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -873,7 +873,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     }
   ],
@@ -1171,7 +1171,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -1422,7 +1422,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -1719,7 +1719,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -2000,7 +2000,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -2267,7 +2267,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -2534,7 +2534,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -2831,7 +2831,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -3098,7 +3098,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -3394,7 +3394,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -3690,7 +3690,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -3956,7 +3956,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -4252,7 +4252,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -4549,7 +4549,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -4860,7 +4860,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -5126,7 +5126,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -5423,7 +5423,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -5720,7 +5720,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -6016,7 +6016,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -6312,7 +6312,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -6608,7 +6608,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -6843,7 +6843,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -7184,7 +7184,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -7480,7 +7480,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -7746,7 +7746,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -8042,7 +8042,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -8353,7 +8353,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -8649,7 +8649,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -8915,7 +8915,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -9211,7 +9211,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -9507,7 +9507,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -9742,7 +9742,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -9993,7 +9993,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -10289,7 +10289,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -10570,7 +10570,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -10805,7 +10805,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -11101,7 +11101,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -11338,7 +11338,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -11604,7 +11604,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -11900,7 +11900,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -12166,7 +12166,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -12462,7 +12462,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -12758,7 +12758,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -12993,7 +12993,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -13229,7 +13229,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -13600,7 +13600,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -13867,7 +13867,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -14178,7 +14178,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -14489,7 +14489,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -14785,7 +14785,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -15081,7 +15081,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -15377,7 +15377,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -15612,7 +15612,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -15847,7 +15847,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -16143,7 +16143,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -16378,7 +16378,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -16674,7 +16674,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -16909,7 +16909,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -17130,7 +17130,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -17365,7 +17365,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     },
     {
@@ -17600,7 +17600,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-03T07:33:01.376Z"
+        "checkedAt": "2026-12-04T14:56:13.888Z"
       }
     }
   ],
@@ -17874,7 +17874,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -18185,7 +18185,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         }
       ]
@@ -18488,7 +18488,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -18739,7 +18739,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -19020,7 +19020,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -19287,7 +19287,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -19584,7 +19584,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -19851,7 +19851,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -20147,7 +20147,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -20443,7 +20443,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -20740,7 +20740,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -21037,7 +21037,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -21334,7 +21334,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -21630,7 +21630,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -21926,7 +21926,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -22222,7 +22222,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -22488,7 +22488,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -22725,7 +22725,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -23021,7 +23021,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -23257,7 +23257,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -23524,7 +23524,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -23820,7 +23820,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -24116,7 +24116,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -24351,7 +24351,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -24586,7 +24586,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -24807,7 +24807,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -25042,7 +25042,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         }
       ]
@@ -25360,7 +25360,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -25671,7 +25671,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         }
       ],
@@ -25970,7 +25970,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -26266,7 +26266,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -26532,7 +26532,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -26798,7 +26798,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -27033,7 +27033,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -27374,7 +27374,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -27670,7 +27670,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -27936,7 +27936,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -28232,7 +28232,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -28543,7 +28543,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -28839,7 +28839,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -29135,7 +29135,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -29431,7 +29431,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -29666,7 +29666,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -29917,7 +29917,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -30213,7 +30213,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -30494,7 +30494,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -30729,7 +30729,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -31025,7 +31025,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -31291,7 +31291,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -31587,7 +31587,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -31853,7 +31853,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -32149,7 +32149,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -32384,7 +32384,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -32755,7 +32755,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football/denmark/superligaen",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -33066,7 +33066,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -33377,7 +33377,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -33673,7 +33673,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -33969,7 +33969,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -34204,7 +34204,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -34439,7 +34439,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -34735,7 +34735,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         },
         {
@@ -34970,7 +34970,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-03T07:33:01.376Z"
+            "checkedAt": "2026-12-04T14:56:13.888Z"
           }
         }
       ]
@@ -35033,6 +35033,6 @@
     "apiErrors": 0,
     "requests": 0,
     "cacheHits": 0,
-    "updatedAt": "2026-12-03T07:33:01.376Z"
+    "updatedAt": "2026-12-04T14:56:13.888Z"
   }
 }
