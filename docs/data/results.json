@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "analysisDateSource": "environment",
   "period": {
-    "from": "2026-12-29",
-    "to": "2027-01-04",
+    "from": "2026-12-30",
+    "to": "2027-01-05",
     "days": 7
   },
-  "updatedAt": "2026-12-29T15:06:13.734Z",
+  "updatedAt": "2026-12-30T14:26:16.524Z",
   "oddsConfiguration": {
     "provider": "TheRundown",
     "bookmaker": "Unibet",
@@ -19,10 +19,10 @@
       3
     ],
     "mainLineOnly": false,
-    "enrichedAt": "2026-12-29T15:06:13.734Z",
+    "enrichedAt": "2026-12-30T14:26:16.524Z",
     "keyConfigured": false
   },
-  "totalMatches": 40,
+  "totalMatches": 42,
   "foundLeagues": [
     {
       "slug": "superliga",
@@ -222,7 +222,7 @@
       },
       "csvRows": 1140,
       "csvFiles": 3,
-      "periodMatches": 20
+      "periodMatches": 22
     },
     {
       "slug": "serie-a",
@@ -547,7 +547,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -813,7 +813,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -1109,7 +1109,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -1405,7 +1405,303 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
+      }
+    },
+    {
+      "fixtureId": null,
+      "leagueSlug": "premier-league",
+      "leagueName": "Premier League",
+      "apiLeagueId": 39,
+      "season": 2026,
+      "date": "2027-01-05",
+      "time": "19:30 (20:30)",
+      "home": "Brighton",
+      "away": "Bournemouth",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+      "historyReady": true,
+      "preCriteria": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "preScore": 74,
+      "metrics": {
+        "homeAvg": 2.3,
+        "awayAvg": 1.4,
+        "hScored": 5,
+        "aScored": 4,
+        "homeOver15": 1,
+        "awayOver15": 0.8,
+        "homeBtts": 0.4,
+        "awayBtts": 0.8,
+        "recentBtts": 0.6000000000000001,
+        "h2hOver15": 1,
+        "h2hCount": 4
+      },
+      "homeForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-19",
+          "time": "15:00 (16:00)",
+          "home": "Brighton",
+          "away": "Arsenal",
+          "homeScore": 3,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-13",
+          "time": "14:00 (15:00)",
+          "home": "Coventry City",
+          "away": "Brighton",
+          "homeScore": 0,
+          "awayScore": 5,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-05",
+          "time": "15:00 (16:00)",
+          "home": "Brighton",
+          "away": "Leeds United",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "14:00 (15:00)",
+          "home": "Chelsea",
+          "away": "Brighton",
+          "homeScore": 4,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-23",
+          "time": "14:00 (15:00)",
+          "home": "Brighton",
+          "away": "Aston Villa",
+          "homeScore": 4,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-20",
+          "time": "14:00 (15:00)",
+          "home": "Bournemouth",
+          "away": "Liverpool",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Brentford",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-05",
+          "time": "12:30 (13:30)",
+          "home": "Newcastle",
+          "away": "Bournemouth",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-29",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Everton",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-23",
+          "time": "14:00 (15:00)",
+          "home": "Manchester City",
+          "away": "Bournemouth",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "score": 79.2,
+      "passed": false,
+      "passedCount": 3,
+      "criteria": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "h2h": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-01-19",
+          "time": "20:00 (21:00)",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2025-09-13",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2025-02-25",
+          "time": "19:30 (20:30)",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2024-11-23",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "homeScore": 1,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "dataQuality": "limited",
+      "sources": {
+        "history": [
+          "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        ],
+        "h2h": "CSV"
+      },
+      "oddsConfiguration": {
+        "source": "therundown",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "rundownSupported": true,
+        "rundownSportId": 11,
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet"
+      },
+      "oddsStatus": "external-link",
+      "oddsSource": null,
+      "bookmaker": "Unibet",
+      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+      "fallbackOddsLabel": "Find odds hos Unibet",
+      "odds": {
+        "available": false,
+        "status": "below-score-threshold",
+        "reason": "Kampens score er under grænsen på 80.",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "market": "Over 1,5 mål",
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet",
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -1701,7 +1997,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -1997,7 +2293,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -2006,10 +2302,10 @@
       "leagueName": "Premier League",
       "apiLeagueId": 39,
       "season": 2026,
-      "date": "2026-12-29",
-      "time": "20:15 (21:15)",
-      "home": "Everton",
-      "away": "Manchester City",
+      "date": "2027-01-05",
+      "time": "19:30 (20:30)",
+      "home": "Arsenal",
+      "away": "Brentford",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -2018,20 +2314,20 @@
       "preCriteria": [
         true,
         true,
-        false,
+        true,
         false
       ],
-      "preScore": 64.5,
+      "preScore": 66,
       "metrics": {
-        "homeAvg": 1.3,
-        "awayAvg": 2.4,
+        "homeAvg": 1.6,
+        "awayAvg": 1.7,
         "hScored": 4,
         "aScored": 5,
-        "homeOver15": 0.6,
-        "awayOver15": 0.6,
-        "homeBtts": 0.4,
+        "homeOver15": 0.8,
+        "awayOver15": 1,
+        "homeBtts": 0.2,
         "awayBtts": 0.6,
-        "recentBtts": 0.5,
+        "recentBtts": 0.4,
         "h2hOver15": 1,
         "h2hCount": 4
       },
@@ -2044,9 +2340,9 @@
           "season": 2026,
           "date": "2026-09-19",
           "time": "15:00 (16:00)",
-          "home": "Everton",
-          "away": "Ipswich Town",
-          "homeScore": 1,
+          "home": "Brighton",
+          "away": "Arsenal",
+          "homeScore": 3,
           "awayScore": 0,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
@@ -2058,25 +2354,10 @@
           "apiLeagueId": 39,
           "season": 2026,
           "date": "2026-09-12",
-          "time": "17:30 (18:30)",
-          "home": "Tottenham",
-          "away": "Everton",
+          "time": "20:00 (21:00)",
+          "home": "Sunderland",
+          "away": "Arsenal",
           "homeScore": 0,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-06",
-          "time": "14:00 (15:00)",
-          "home": "Everton",
-          "away": "Manchester Utd",
-          "homeScore": 2,
           "awayScore": 2,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
@@ -2087,11 +2368,11 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-08-29",
-          "time": "15:00 (16:00)",
-          "home": "Bournemouth",
-          "away": "Everton",
-          "homeScore": 1,
+          "date": "2026-09-06",
+          "time": "16:30 (17:30)",
+          "home": "Arsenal",
+          "away": "Chelsea",
+          "homeScore": 2,
           "awayScore": 1,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
@@ -2102,11 +2383,26 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-08-22",
-          "time": "15:00 (16:00)",
-          "home": "Everton",
-          "away": "Crystal Palace",
-          "homeScore": 2,
+          "date": "2026-08-31",
+          "time": "20:00 (21:00)",
+          "home": "Aston Villa",
+          "away": "Arsenal",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-21",
+          "time": "20:00 (21:00)",
+          "home": "Arsenal",
+          "away": "Coventry City",
+          "homeScore": 3,
           "awayScore": 0,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
@@ -2119,12 +2415,12 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-09-20",
-          "time": "14:00 (15:00)",
-          "home": "Manchester City",
-          "away": "Sunderland",
-          "homeScore": 5,
-          "awayScore": 3,
+          "date": "2026-09-18",
+          "time": "20:00 (21:00)",
+          "home": "Brentford",
+          "away": "Chelsea",
+          "homeScore": 3,
+          "awayScore": 0,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         },
@@ -2134,12 +2430,12 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-09-13",
-          "time": "16:30 (17:30)",
-          "home": "Manchester Utd",
-          "away": "Manchester City",
-          "homeScore": 0,
-          "awayScore": 1,
+          "date": "2026-09-12",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Brentford",
+          "homeScore": 2,
+          "awayScore": 2,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         },
@@ -2151,52 +2447,52 @@
           "season": 2026,
           "date": "2026-09-05",
           "time": "15:00 (16:00)",
-          "home": "Manchester City",
-          "away": "Coventry City",
+          "home": "Brentford",
+          "away": "Sunderland",
           "homeScore": 1,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-28",
-          "time": "20:00 (21:00)",
-          "home": "Crystal Palace",
-          "away": "Manchester City",
-          "homeScore": 1,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-23",
-          "time": "14:00 (15:00)",
-          "home": "Manchester City",
-          "away": "Bournemouth",
-          "homeScore": 2,
           "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "14:00 (15:00)",
+          "home": "Leeds United",
+          "away": "Brentford",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-22",
+          "time": "17:30 (18:30)",
+          "home": "Brentford",
+          "away": "Tottenham",
+          "homeScore": 3,
+          "awayScore": 0,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         }
       ],
-      "score": 71.7,
+      "score": 72.8,
       "passed": false,
-      "passedCount": 2,
+      "passedCount": 3,
       "criteria": [
         true,
         false,
         true,
-        false,
+        true,
         false
       ],
       "h2h": [
@@ -2206,12 +2502,12 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-05-04",
+          "date": "2026-02-12",
           "time": "20:00 (21:00)",
-          "home": "Everton",
-          "away": "Manchester City",
-          "homeScore": 3,
-          "awayScore": 3,
+          "home": "Brentford",
+          "away": "Arsenal",
+          "homeScore": 1,
+          "awayScore": 1,
           "status": "finished",
           "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
         },
@@ -2221,10 +2517,10 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2025-10-18",
-          "time": "15:00 (16:00)",
-          "home": "Manchester City",
-          "away": "Everton",
+          "date": "2025-12-03",
+          "time": "19:30 (20:30)",
+          "home": "Arsenal",
+          "away": "Brentford",
           "homeScore": 2,
           "awayScore": 0,
           "status": "finished",
@@ -2236,12 +2532,12 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2025-04-19",
-          "time": "15:00 (16:00)",
-          "home": "Everton",
-          "away": "Manchester City",
-          "homeScore": 0,
-          "awayScore": 2,
+          "date": "2025-04-12",
+          "time": "17:30 (18:30)",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "homeScore": 1,
+          "awayScore": 1,
           "status": "finished",
           "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
         },
@@ -2251,12 +2547,12 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2024-12-26",
-          "time": "12:30 (13:30)",
-          "home": "Manchester City",
-          "away": "Everton",
+          "date": "2025-01-01",
+          "time": "17:30 (18:30)",
+          "home": "Brentford",
+          "away": "Arsenal",
           "homeScore": 1,
-          "awayScore": 1,
+          "awayScore": 3,
           "status": "finished",
           "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
         }
@@ -2293,7 +2589,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -2589,7 +2885,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -2855,7 +3151,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -3151,7 +3447,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -3417,7 +3713,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -3713,7 +4009,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -3948,303 +4244,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
-      }
-    },
-    {
-      "fixtureId": null,
-      "leagueSlug": "premier-league",
-      "leagueName": "Premier League",
-      "apiLeagueId": 39,
-      "season": 2026,
-      "date": "2026-12-29",
-      "time": "19:30 (20:30)",
-      "home": "Tottenham",
-      "away": "Brighton",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-      "historyReady": true,
-      "preCriteria": [
-        false,
-        false,
-        false,
-        false
-      ],
-      "preScore": 52,
-      "metrics": {
-        "homeAvg": 0.8,
-        "awayAvg": 2.3,
-        "hScored": 1,
-        "aScored": 5,
-        "homeOver15": 0.6,
-        "awayOver15": 1,
-        "homeBtts": 0.2,
-        "awayBtts": 0.4,
-        "recentBtts": 0.30000000000000004,
-        "h2hOver15": 1,
-        "h2hCount": 4
-      },
-      "homeForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-19",
-          "time": "12:30 (13:30)",
-          "home": "Tottenham",
-          "away": "Aston Villa",
-          "homeScore": 2,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-12",
-          "time": "17:30 (18:30)",
-          "home": "Tottenham",
-          "away": "Everton",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:00 (16:00)",
-          "home": "Nottingham",
-          "away": "Tottenham",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-29",
-          "time": "17:30 (18:30)",
-          "home": "Tottenham",
-          "away": "Newcastle",
-          "homeScore": 0,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-22",
-          "time": "17:30 (18:30)",
-          "home": "Brentford",
-          "away": "Tottenham",
-          "homeScore": 3,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "awayForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-19",
-          "time": "15:00 (16:00)",
-          "home": "Brighton",
-          "away": "Arsenal",
-          "homeScore": 3,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-13",
-          "time": "14:00 (15:00)",
-          "home": "Coventry City",
-          "away": "Brighton",
-          "homeScore": 0,
-          "awayScore": 5,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:00 (16:00)",
-          "home": "Brighton",
-          "away": "Leeds United",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-30",
-          "time": "14:00 (15:00)",
-          "home": "Chelsea",
-          "away": "Brighton",
-          "homeScore": 4,
-          "awayScore": 3,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-23",
-          "time": "14:00 (15:00)",
-          "home": "Brighton",
-          "away": "Aston Villa",
-          "homeScore": 4,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "score": 61.7,
-      "passed": false,
-      "passedCount": 0,
-      "criteria": [
-        false,
-        false,
-        false,
-        false,
-        false
-      ],
-      "h2h": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-04-18",
-          "time": "17:30 (18:30)",
-          "home": "Tottenham",
-          "away": "Brighton",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2025-09-20",
-          "time": "15:00 (16:00)",
-          "home": "Brighton",
-          "away": "Tottenham",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2025-05-25",
-          "time": "16:00 (17:00)",
-          "home": "Tottenham",
-          "away": "Brighton",
-          "homeScore": 1,
-          "awayScore": 4,
-          "status": "finished",
-          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2024-10-06",
-          "time": "16:30 (17:30)",
-          "home": "Brighton",
-          "away": "Tottenham",
-          "homeScore": 3,
-          "awayScore": 2,
-          "status": "finished",
-          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "dataQuality": "limited",
-      "sources": {
-        "history": [
-          "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        ],
-        "h2h": "CSV"
-      },
-      "oddsConfiguration": {
-        "source": "therundown",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "rundownSupported": true,
-        "rundownSportId": 11,
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet"
-      },
-      "oddsStatus": "external-link",
-      "oddsSource": null,
-      "bookmaker": "Unibet",
-      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-      "fallbackOddsLabel": "Find odds hos Unibet",
-      "odds": {
-        "available": false,
-        "status": "below-score-threshold",
-        "reason": "Kampens score er under grænsen på 80.",
-        "provider": "TheRundown",
-        "bookmaker": "Unibet",
-        "bookmakerId": 21,
-        "market": "Over 1,5 mål",
-        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-        "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -4510,7 +4510,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -4806,7 +4806,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -5102,7 +5102,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -5398,7 +5398,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -5694,7 +5694,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -5990,7 +5990,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -6286,7 +6286,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -6582,7 +6582,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -6878,7 +6878,273 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
+      }
+    },
+    {
+      "fixtureId": null,
+      "leagueSlug": "premier-league",
+      "leagueName": "Premier League",
+      "apiLeagueId": 39,
+      "season": 2026,
+      "date": "2027-01-05",
+      "time": "20:15 (21:15)",
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+      "historyReady": true,
+      "preCriteria": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "preScore": 55.5,
+      "metrics": {
+        "homeAvg": 1.2,
+        "awayAvg": 1.6,
+        "hScored": 4,
+        "aScored": 4,
+        "homeOver15": 0.8,
+        "awayOver15": 0.6,
+        "homeBtts": 0.6,
+        "awayBtts": 0.4,
+        "recentBtts": 0.5,
+        "h2hOver15": 0.5,
+        "h2hCount": 2
+      },
+      "homeForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-20",
+          "time": "14:00 (15:00)",
+          "home": "Manchester City",
+          "away": "Sunderland",
+          "homeScore": 5,
+          "awayScore": 3,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "20:00 (21:00)",
+          "home": "Sunderland",
+          "away": "Arsenal",
+          "homeScore": 0,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-05",
+          "time": "15:00 (16:00)",
+          "home": "Brentford",
+          "away": "Sunderland",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-30",
+          "time": "14:00 (15:00)",
+          "home": "Sunderland",
+          "away": "Fulham",
+          "homeScore": 1,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-22",
+          "time": "15:00 (16:00)",
+          "home": "Ipswich Town",
+          "away": "Sunderland",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-20",
+          "time": "14:00 (15:00)",
+          "home": "Bournemouth",
+          "away": "Liverpool",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "15:00 (16:00)",
+          "home": "Liverpool",
+          "away": "Fulham",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-04",
+          "time": "20:00 (21:00)",
+          "home": "Ipswich Town",
+          "away": "Liverpool",
+          "homeScore": 0,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-29",
+          "time": "12:30 (13:30)",
+          "home": "Liverpool",
+          "away": "Nottingham",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-23",
+          "time": "16:30 (17:30)",
+          "home": "Newcastle",
+          "away": "Liverpool",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "score": 54.2,
+      "passed": false,
+      "passedCount": 2,
+      "criteria": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "h2h": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-02-11",
+          "time": "20:15 (21:15)",
+          "home": "Sunderland",
+          "away": "Liverpool",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2025-12-03",
+          "time": "20:15 (21:15)",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "dataQuality": "limited",
+      "sources": {
+        "history": [
+          "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        ],
+        "h2h": "CSV"
+      },
+      "oddsConfiguration": {
+        "source": "therundown",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "rundownSupported": true,
+        "rundownSportId": 11,
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet"
+      },
+      "oddsStatus": "external-link",
+      "oddsSource": null,
+      "bookmaker": "Unibet",
+      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+      "fallbackOddsLabel": "Find odds hos Unibet",
+      "odds": {
+        "available": false,
+        "status": "below-score-threshold",
+        "reason": "Kampens score er under grænsen på 80.",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "market": "Over 1,5 mål",
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet",
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -7174,7 +7440,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -7440,7 +7706,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -7706,7 +7972,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -7972,7 +8238,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -8268,7 +8534,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -8564,7 +8830,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -8860,7 +9126,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -9126,7 +9392,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -9422,7 +9688,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -9657,7 +9923,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -9892,7 +10158,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -10127,7 +10393,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -10362,7 +10628,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -10371,10 +10637,10 @@
       "leagueName": "Premier League",
       "apiLeagueId": 39,
       "season": 2026,
-      "date": "2026-12-29",
+      "date": "2027-01-05",
       "time": "19:30 (20:30)",
-      "home": "Hull City",
-      "away": "Leeds United",
+      "home": "Everton",
+      "away": "Aston Villa",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
@@ -10382,23 +10648,23 @@
       "historyReady": true,
       "preCriteria": [
         true,
-        true,
+        false,
         false,
         false
       ],
-      "preScore": 51,
+      "preScore": 44,
       "metrics": {
-        "homeAvg": 1.2,
-        "awayAvg": 1.4,
+        "homeAvg": 1.3,
+        "awayAvg": 1.3,
         "hScored": 4,
-        "aScored": 4,
+        "aScored": 2,
         "homeOver15": 0.6,
         "awayOver15": 0.6,
         "homeBtts": 0.4,
-        "awayBtts": 0.6,
-        "recentBtts": 0.5,
-        "h2hOver15": 0,
-        "h2hCount": 0
+        "awayBtts": 0.4,
+        "recentBtts": 0.4,
+        "h2hOver15": 0.25,
+        "h2hCount": 4
       },
       "homeForm": [
         {
@@ -10409,10 +10675,87 @@
           "season": 2026,
           "date": "2026-09-19",
           "time": "15:00 (16:00)",
-          "home": "Newcastle",
-          "away": "Hull City",
+          "home": "Everton",
+          "away": "Ipswich Town",
+          "homeScore": 1,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "17:30 (18:30)",
+          "home": "Tottenham",
+          "away": "Everton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-06",
+          "time": "14:00 (15:00)",
+          "home": "Everton",
+          "away": "Manchester Utd",
           "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-29",
+          "time": "15:00 (16:00)",
+          "home": "Bournemouth",
+          "away": "Everton",
+          "homeScore": 1,
           "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-22",
+          "time": "15:00 (16:00)",
+          "home": "Everton",
+          "away": "Crystal Palace",
+          "homeScore": 2,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-19",
+          "time": "12:30 (13:30)",
+          "home": "Tottenham",
+          "away": "Aston Villa",
+          "homeScore": 2,
+          "awayScore": 3,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         },
@@ -10424,9 +10767,9 @@
           "season": 2026,
           "date": "2026-09-12",
           "time": "15:00 (16:00)",
-          "home": "Chelsea",
-          "away": "Hull City",
-          "homeScore": 2,
+          "home": "Aston Villa",
+          "away": "Nottingham",
+          "homeScore": 1,
           "awayScore": 2,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
@@ -10452,125 +10795,109 @@
           "leagueName": "Premier League",
           "apiLeagueId": 39,
           "season": 2026,
-          "date": "2026-08-29",
-          "time": "15:00 (16:00)",
-          "home": "Coventry City",
-          "away": "Hull City",
-          "homeScore": 0,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-22",
-          "time": "12:30 (13:30)",
-          "home": "Hull City",
-          "away": "Manchester Utd",
-          "homeScore": 2,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        }
-      ],
-      "awayForm": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-20",
-          "time": "14:00 (15:00)",
-          "home": "Leeds United",
-          "away": "Crystal Palace",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-14",
+          "date": "2026-08-31",
           "time": "20:00 (21:00)",
-          "home": "Leeds United",
-          "away": "Newcastle",
-          "homeScore": 4,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-09-05",
-          "time": "15:00 (16:00)",
-          "home": "Brighton",
-          "away": "Leeds United",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-30",
-          "time": "14:00 (15:00)",
-          "home": "Leeds United",
-          "away": "Brentford",
-          "homeScore": 1,
-          "awayScore": 1,
-          "status": "finished",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-08-22",
-          "time": "15:00 (16:00)",
-          "home": "Nottingham",
-          "away": "Leeds United",
+          "home": "Aston Villa",
+          "away": "Arsenal",
           "homeScore": 0,
           "awayScore": 1,
           "status": "finished",
           "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-23",
+          "time": "14:00 (15:00)",
+          "home": "Brighton",
+          "away": "Aston Villa",
+          "homeScore": 4,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         }
       ],
-      "score": 40.5,
+      "score": 40,
       "passed": false,
-      "passedCount": 2,
+      "passedCount": 1,
       "criteria": [
         true,
         false,
-        true,
+        false,
         false,
         false
       ],
-      "h2h": [],
+      "h2h": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-01-18",
+          "time": "16:30 (17:30)",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2025-09-13",
+          "time": "15:00 (16:00)",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2025-01-15",
+          "time": "19:30 (20:30)",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2024-09-14",
+          "time": "17:30 (18:30)",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "homeScore": 3,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+        }
+      ],
       "dataQuality": "limited",
       "sources": {
         "history": [
           "CSV:2026-2027 Premier League Scores & Fixtures.csv"
         ],
-        "h2h": "Ingen H2H-data"
+        "h2h": "CSV"
       },
       "oddsConfiguration": {
         "source": "therundown",
@@ -10597,7 +10924,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -10893,7 +11220,242 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
+      }
+    },
+    {
+      "fixtureId": null,
+      "leagueSlug": "premier-league",
+      "leagueName": "Premier League",
+      "apiLeagueId": 39,
+      "season": 2026,
+      "date": "2027-01-05",
+      "time": "19:30 (20:30)",
+      "home": "Nottingham",
+      "away": "Hull City",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+      "historyReady": true,
+      "preCriteria": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "preScore": 43.5,
+      "metrics": {
+        "homeAvg": 1.6,
+        "awayAvg": 1.2,
+        "hScored": 2,
+        "aScored": 4,
+        "homeOver15": 0.4,
+        "awayOver15": 0.6,
+        "homeBtts": 0.4,
+        "awayBtts": 0.4,
+        "recentBtts": 0.4,
+        "h2hOver15": 0,
+        "h2hCount": 0
+      },
+      "homeForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-19",
+          "time": "17:30 (18:30)",
+          "home": "Nottingham",
+          "away": "Coventry City",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "15:00 (16:00)",
+          "home": "Aston Villa",
+          "away": "Nottingham",
+          "homeScore": 1,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-05",
+          "time": "15:00 (16:00)",
+          "home": "Nottingham",
+          "away": "Tottenham",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-29",
+          "time": "12:30 (13:30)",
+          "home": "Liverpool",
+          "away": "Nottingham",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-22",
+          "time": "15:00 (16:00)",
+          "home": "Nottingham",
+          "away": "Leeds United",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "awayForm": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-19",
+          "time": "15:00 (16:00)",
+          "home": "Newcastle",
+          "away": "Hull City",
+          "homeScore": 2,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-12",
+          "time": "15:00 (16:00)",
+          "home": "Chelsea",
+          "away": "Hull City",
+          "homeScore": 2,
+          "awayScore": 2,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-09-05",
+          "time": "17:30 (18:30)",
+          "home": "Hull City",
+          "away": "Aston Villa",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-29",
+          "time": "15:00 (16:00)",
+          "home": "Coventry City",
+          "away": "Hull City",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2026-08-22",
+          "time": "12:30 (13:30)",
+          "home": "Hull City",
+          "away": "Manchester Utd",
+          "homeScore": 2,
+          "awayScore": 0,
+          "status": "finished",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        }
+      ],
+      "score": 34.7,
+      "passed": false,
+      "passedCount": 1,
+      "criteria": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "h2h": [],
+      "dataQuality": "limited",
+      "sources": {
+        "history": [
+          "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+        ],
+        "h2h": "Ingen H2H-data"
+      },
+      "oddsConfiguration": {
+        "source": "therundown",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "rundownSupported": true,
+        "rundownSportId": 11,
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet"
+      },
+      "oddsStatus": "external-link",
+      "oddsSource": null,
+      "bookmaker": "Unibet",
+      "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+      "fallbackOddsLabel": "Find odds hos Unibet",
+      "odds": {
+        "available": false,
+        "status": "below-score-threshold",
+        "reason": "Kampens score er under grænsen på 80.",
+        "provider": "TheRundown",
+        "bookmaker": "Unibet",
+        "bookmakerId": 21,
+        "market": "Over 1,5 mål",
+        "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+        "fallbackLabel": "Find odds hos Unibet",
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -11128,7 +11690,7 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     },
     {
@@ -11363,845 +11925,11 @@
         "market": "Over 1,5 mål",
         "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
         "fallbackLabel": "Find odds hos Unibet",
-        "checkedAt": "2026-12-29T15:06:13.734Z"
+        "checkedAt": "2026-12-30T14:26:16.524Z"
       }
     }
   ],
   "matchesByDate": [
-    {
-      "date": "2026-12-29",
-      "totalMatches": 3,
-      "approved": [],
-      "nearMisses": [
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-12-29",
-          "time": "20:15 (21:15)",
-          "home": "Everton",
-          "away": "Manchester City",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            true,
-            true,
-            false,
-            false
-          ],
-          "preScore": 64.5,
-          "metrics": {
-            "homeAvg": 1.3,
-            "awayAvg": 2.4,
-            "hScored": 4,
-            "aScored": 5,
-            "homeOver15": 0.6,
-            "awayOver15": 0.6,
-            "homeBtts": 0.4,
-            "awayBtts": 0.6,
-            "recentBtts": 0.5,
-            "h2hOver15": 1,
-            "h2hCount": 4
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "15:00 (16:00)",
-              "home": "Everton",
-              "away": "Ipswich Town",
-              "homeScore": 1,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "17:30 (18:30)",
-              "home": "Tottenham",
-              "away": "Everton",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-06",
-              "time": "14:00 (15:00)",
-              "home": "Everton",
-              "away": "Manchester Utd",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-29",
-              "time": "15:00 (16:00)",
-              "home": "Bournemouth",
-              "away": "Everton",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-22",
-              "time": "15:00 (16:00)",
-              "home": "Everton",
-              "away": "Crystal Palace",
-              "homeScore": 2,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-20",
-              "time": "14:00 (15:00)",
-              "home": "Manchester City",
-              "away": "Sunderland",
-              "homeScore": 5,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-13",
-              "time": "16:30 (17:30)",
-              "home": "Manchester Utd",
-              "away": "Manchester City",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:00 (16:00)",
-              "home": "Manchester City",
-              "away": "Coventry City",
-              "homeScore": 1,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-28",
-              "time": "20:00 (21:00)",
-              "home": "Crystal Palace",
-              "away": "Manchester City",
-              "homeScore": 1,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-23",
-              "time": "14:00 (15:00)",
-              "home": "Manchester City",
-              "away": "Bournemouth",
-              "homeScore": 2,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "score": 71.7,
-          "passed": false,
-          "passedCount": 2,
-          "criteria": [
-            true,
-            false,
-            true,
-            false,
-            false
-          ],
-          "h2h": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-05-04",
-              "time": "20:00 (21:00)",
-              "home": "Everton",
-              "away": "Manchester City",
-              "homeScore": 3,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-10-18",
-              "time": "15:00 (16:00)",
-              "home": "Manchester City",
-              "away": "Everton",
-              "homeScore": 2,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-04-19",
-              "time": "15:00 (16:00)",
-              "home": "Everton",
-              "away": "Manchester City",
-              "homeScore": 0,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2024-12-26",
-              "time": "12:30 (13:30)",
-              "home": "Manchester City",
-              "away": "Everton",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            ],
-            "h2h": "CSV"
-          },
-          "oddsConfiguration": {
-            "source": "therundown",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": true,
-            "rundownSportId": 11,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "below-score-threshold",
-            "reason": "Kampens score er under grænsen på 80.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
-          }
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-12-29",
-          "time": "19:30 (20:30)",
-          "home": "Tottenham",
-          "away": "Brighton",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            false,
-            false,
-            false,
-            false
-          ],
-          "preScore": 52,
-          "metrics": {
-            "homeAvg": 0.8,
-            "awayAvg": 2.3,
-            "hScored": 1,
-            "aScored": 5,
-            "homeOver15": 0.6,
-            "awayOver15": 1,
-            "homeBtts": 0.2,
-            "awayBtts": 0.4,
-            "recentBtts": 0.30000000000000004,
-            "h2hOver15": 1,
-            "h2hCount": 4
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "12:30 (13:30)",
-              "home": "Tottenham",
-              "away": "Aston Villa",
-              "homeScore": 2,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "17:30 (18:30)",
-              "home": "Tottenham",
-              "away": "Everton",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:00 (16:00)",
-              "home": "Nottingham",
-              "away": "Tottenham",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-29",
-              "time": "17:30 (18:30)",
-              "home": "Tottenham",
-              "away": "Newcastle",
-              "homeScore": 0,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-22",
-              "time": "17:30 (18:30)",
-              "home": "Brentford",
-              "away": "Tottenham",
-              "homeScore": 3,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "15:00 (16:00)",
-              "home": "Brighton",
-              "away": "Arsenal",
-              "homeScore": 3,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-13",
-              "time": "14:00 (15:00)",
-              "home": "Coventry City",
-              "away": "Brighton",
-              "homeScore": 0,
-              "awayScore": 5,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:00 (16:00)",
-              "home": "Brighton",
-              "away": "Leeds United",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-30",
-              "time": "14:00 (15:00)",
-              "home": "Chelsea",
-              "away": "Brighton",
-              "homeScore": 4,
-              "awayScore": 3,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-23",
-              "time": "14:00 (15:00)",
-              "home": "Brighton",
-              "away": "Aston Villa",
-              "homeScore": 4,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "score": 61.7,
-          "passed": false,
-          "passedCount": 0,
-          "criteria": [
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "h2h": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-04-18",
-              "time": "17:30 (18:30)",
-              "home": "Tottenham",
-              "away": "Brighton",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-09-20",
-              "time": "15:00 (16:00)",
-              "home": "Brighton",
-              "away": "Tottenham",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2025-05-25",
-              "time": "16:00 (17:00)",
-              "home": "Tottenham",
-              "away": "Brighton",
-              "homeScore": 1,
-              "awayScore": 4,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2024-10-06",
-              "time": "16:30 (17:30)",
-              "home": "Brighton",
-              "away": "Tottenham",
-              "homeScore": 3,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            ],
-            "h2h": "CSV"
-          },
-          "oddsConfiguration": {
-            "source": "therundown",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": true,
-            "rundownSportId": 11,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "below-score-threshold",
-            "reason": "Kampens score er under grænsen på 80.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
-          }
-        },
-        {
-          "fixtureId": null,
-          "leagueSlug": "premier-league",
-          "leagueName": "Premier League",
-          "apiLeagueId": 39,
-          "season": 2026,
-          "date": "2026-12-29",
-          "time": "19:30 (20:30)",
-          "home": "Hull City",
-          "away": "Leeds United",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "scheduled",
-          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
-          "historyReady": true,
-          "preCriteria": [
-            true,
-            true,
-            false,
-            false
-          ],
-          "preScore": 51,
-          "metrics": {
-            "homeAvg": 1.2,
-            "awayAvg": 1.4,
-            "hScored": 4,
-            "aScored": 4,
-            "homeOver15": 0.6,
-            "awayOver15": 0.6,
-            "homeBtts": 0.4,
-            "awayBtts": 0.6,
-            "recentBtts": 0.5,
-            "h2hOver15": 0,
-            "h2hCount": 0
-          },
-          "homeForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-19",
-              "time": "15:00 (16:00)",
-              "home": "Newcastle",
-              "away": "Hull City",
-              "homeScore": 2,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-12",
-              "time": "15:00 (16:00)",
-              "home": "Chelsea",
-              "away": "Hull City",
-              "homeScore": 2,
-              "awayScore": 2,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "17:30 (18:30)",
-              "home": "Hull City",
-              "away": "Aston Villa",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-29",
-              "time": "15:00 (16:00)",
-              "home": "Coventry City",
-              "away": "Hull City",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-22",
-              "time": "12:30 (13:30)",
-              "home": "Hull City",
-              "away": "Manchester Utd",
-              "homeScore": 2,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "awayForm": [
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-20",
-              "time": "14:00 (15:00)",
-              "home": "Leeds United",
-              "away": "Crystal Palace",
-              "homeScore": 0,
-              "awayScore": 0,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-14",
-              "time": "20:00 (21:00)",
-              "home": "Leeds United",
-              "away": "Newcastle",
-              "homeScore": 4,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-09-05",
-              "time": "15:00 (16:00)",
-              "home": "Brighton",
-              "away": "Leeds United",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-30",
-              "time": "14:00 (15:00)",
-              "home": "Leeds United",
-              "away": "Brentford",
-              "homeScore": 1,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            },
-            {
-              "fixtureId": null,
-              "leagueSlug": "premier-league",
-              "leagueName": "Premier League",
-              "apiLeagueId": 39,
-              "season": 2026,
-              "date": "2026-08-22",
-              "time": "15:00 (16:00)",
-              "home": "Nottingham",
-              "away": "Leeds United",
-              "homeScore": 0,
-              "awayScore": 1,
-              "status": "finished",
-              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            }
-          ],
-          "score": 40.5,
-          "passed": false,
-          "passedCount": 2,
-          "criteria": [
-            true,
-            false,
-            true,
-            false,
-            false
-          ],
-          "h2h": [],
-          "dataQuality": "limited",
-          "sources": {
-            "history": [
-              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
-            ],
-            "h2h": "Ingen H2H-data"
-          },
-          "oddsConfiguration": {
-            "source": "therundown",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "rundownSupported": true,
-            "rundownSportId": 11,
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet"
-          },
-          "oddsStatus": "external-link",
-          "oddsSource": null,
-          "bookmaker": "Unibet",
-          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
-          "fallbackOddsLabel": "Find odds hos Unibet",
-          "odds": {
-            "available": false,
-            "status": "below-score-threshold",
-            "reason": "Kampens score er under grænsen på 80.",
-            "provider": "TheRundown",
-            "bookmaker": "Unibet",
-            "bookmakerId": 21,
-            "market": "Over 1,5 mål",
-            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
-            "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-30",
       "totalMatches": 7,
@@ -12500,7 +12228,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -12766,7 +12494,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -13032,7 +12760,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -13328,7 +13056,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -13624,7 +13352,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -13920,7 +13648,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -14155,7 +13883,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         }
       ]
@@ -14428,7 +14156,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         }
       ]
@@ -14731,7 +14459,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -15027,7 +14755,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -15323,7 +15051,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -15589,7 +15317,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -15824,7 +15552,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -16120,7 +15848,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -16355,7 +16083,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         }
       ]
@@ -16658,7 +16386,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -16924,7 +16652,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -17220,7 +16948,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -17516,7 +17244,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -17812,7 +17540,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -18078,7 +17806,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -18374,7 +18102,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -18609,7 +18337,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -18905,7 +18633,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -19201,7 +18929,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -19497,7 +19225,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -19793,7 +19521,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -20089,7 +19817,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -20355,7 +20083,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -20651,7 +20379,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -20947,7 +20675,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -21243,7 +20971,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -21509,7 +21237,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -21805,7 +21533,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -22040,7 +21768,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -22275,7 +22003,7 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         },
         {
@@ -22510,7 +22238,1403 @@
             "market": "Over 1,5 mål",
             "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
             "fallbackLabel": "Find odds hos Unibet",
-            "checkedAt": "2026-12-29T15:06:13.734Z"
+            "checkedAt": "2026-12-30T14:26:16.524Z"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "totalMatches": 5,
+      "approved": [],
+      "nearMisses": [
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2027-01-05",
+          "time": "19:30 (20:30)",
+          "home": "Brighton",
+          "away": "Bournemouth",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "preScore": 74,
+          "metrics": {
+            "homeAvg": 2.3,
+            "awayAvg": 1.4,
+            "hScored": 5,
+            "aScored": 4,
+            "homeOver15": 1,
+            "awayOver15": 0.8,
+            "homeBtts": 0.4,
+            "awayBtts": 0.8,
+            "recentBtts": 0.6000000000000001,
+            "h2hOver15": 1,
+            "h2hCount": 4
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "15:00 (16:00)",
+              "home": "Brighton",
+              "away": "Arsenal",
+              "homeScore": 3,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-13",
+              "time": "14:00 (15:00)",
+              "home": "Coventry City",
+              "away": "Brighton",
+              "homeScore": 0,
+              "awayScore": 5,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "15:00 (16:00)",
+              "home": "Brighton",
+              "away": "Leeds United",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "14:00 (15:00)",
+              "home": "Chelsea",
+              "away": "Brighton",
+              "homeScore": 4,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-23",
+              "time": "14:00 (15:00)",
+              "home": "Brighton",
+              "away": "Aston Villa",
+              "homeScore": 4,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-20",
+              "time": "14:00 (15:00)",
+              "home": "Bournemouth",
+              "away": "Liverpool",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Brentford",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "12:30 (13:30)",
+              "home": "Newcastle",
+              "away": "Bournemouth",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-29",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Everton",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-23",
+              "time": "14:00 (15:00)",
+              "home": "Manchester City",
+              "away": "Bournemouth",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "score": 79.2,
+          "passed": false,
+          "passedCount": 3,
+          "criteria": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-01-19",
+              "time": "20:00 (21:00)",
+              "home": "Brighton",
+              "away": "Bournemouth",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-09-13",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Brighton",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-02-25",
+              "time": "19:30 (20:30)",
+              "home": "Brighton",
+              "away": "Bournemouth",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2024-11-23",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Brighton",
+              "homeScore": 1,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "therundown",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": true,
+            "rundownSportId": 11,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-12-30T14:26:16.524Z"
+          }
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2027-01-05",
+          "time": "19:30 (20:30)",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "preScore": 66,
+          "metrics": {
+            "homeAvg": 1.6,
+            "awayAvg": 1.7,
+            "hScored": 4,
+            "aScored": 5,
+            "homeOver15": 0.8,
+            "awayOver15": 1,
+            "homeBtts": 0.2,
+            "awayBtts": 0.6,
+            "recentBtts": 0.4,
+            "h2hOver15": 1,
+            "h2hCount": 4
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "15:00 (16:00)",
+              "home": "Brighton",
+              "away": "Arsenal",
+              "homeScore": 3,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "20:00 (21:00)",
+              "home": "Sunderland",
+              "away": "Arsenal",
+              "homeScore": 0,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-06",
+              "time": "16:30 (17:30)",
+              "home": "Arsenal",
+              "away": "Chelsea",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-31",
+              "time": "20:00 (21:00)",
+              "home": "Aston Villa",
+              "away": "Arsenal",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-21",
+              "time": "20:00 (21:00)",
+              "home": "Arsenal",
+              "away": "Coventry City",
+              "homeScore": 3,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-18",
+              "time": "20:00 (21:00)",
+              "home": "Brentford",
+              "away": "Chelsea",
+              "homeScore": 3,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Brentford",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "15:00 (16:00)",
+              "home": "Brentford",
+              "away": "Sunderland",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "14:00 (15:00)",
+              "home": "Leeds United",
+              "away": "Brentford",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-22",
+              "time": "17:30 (18:30)",
+              "home": "Brentford",
+              "away": "Tottenham",
+              "homeScore": 3,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "score": 72.8,
+          "passed": false,
+          "passedCount": 3,
+          "criteria": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-02-12",
+              "time": "20:00 (21:00)",
+              "home": "Brentford",
+              "away": "Arsenal",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-12-03",
+              "time": "19:30 (20:30)",
+              "home": "Arsenal",
+              "away": "Brentford",
+              "homeScore": 2,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-04-12",
+              "time": "17:30 (18:30)",
+              "home": "Arsenal",
+              "away": "Brentford",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-01-01",
+              "time": "17:30 (18:30)",
+              "home": "Brentford",
+              "away": "Arsenal",
+              "homeScore": 1,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "therundown",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": true,
+            "rundownSportId": 11,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-12-30T14:26:16.524Z"
+          }
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2027-01-05",
+          "time": "20:15 (21:15)",
+          "home": "Sunderland",
+          "away": "Liverpool",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "preScore": 55.5,
+          "metrics": {
+            "homeAvg": 1.2,
+            "awayAvg": 1.6,
+            "hScored": 4,
+            "aScored": 4,
+            "homeOver15": 0.8,
+            "awayOver15": 0.6,
+            "homeBtts": 0.6,
+            "awayBtts": 0.4,
+            "recentBtts": 0.5,
+            "h2hOver15": 0.5,
+            "h2hCount": 2
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-20",
+              "time": "14:00 (15:00)",
+              "home": "Manchester City",
+              "away": "Sunderland",
+              "homeScore": 5,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "20:00 (21:00)",
+              "home": "Sunderland",
+              "away": "Arsenal",
+              "homeScore": 0,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "15:00 (16:00)",
+              "home": "Brentford",
+              "away": "Sunderland",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-30",
+              "time": "14:00 (15:00)",
+              "home": "Sunderland",
+              "away": "Fulham",
+              "homeScore": 1,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-22",
+              "time": "15:00 (16:00)",
+              "home": "Ipswich Town",
+              "away": "Sunderland",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-20",
+              "time": "14:00 (15:00)",
+              "home": "Bournemouth",
+              "away": "Liverpool",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Liverpool",
+              "away": "Fulham",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-04",
+              "time": "20:00 (21:00)",
+              "home": "Ipswich Town",
+              "away": "Liverpool",
+              "homeScore": 0,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-29",
+              "time": "12:30 (13:30)",
+              "home": "Liverpool",
+              "away": "Nottingham",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-23",
+              "time": "16:30 (17:30)",
+              "home": "Newcastle",
+              "away": "Liverpool",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "score": 54.2,
+          "passed": false,
+          "passedCount": 2,
+          "criteria": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-02-11",
+              "time": "20:15 (21:15)",
+              "home": "Sunderland",
+              "away": "Liverpool",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-12-03",
+              "time": "20:15 (21:15)",
+              "home": "Liverpool",
+              "away": "Sunderland",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "therundown",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": true,
+            "rundownSportId": 11,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-12-30T14:26:16.524Z"
+          }
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2027-01-05",
+          "time": "19:30 (20:30)",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "preScore": 44,
+          "metrics": {
+            "homeAvg": 1.3,
+            "awayAvg": 1.3,
+            "hScored": 4,
+            "aScored": 2,
+            "homeOver15": 0.6,
+            "awayOver15": 0.6,
+            "homeBtts": 0.4,
+            "awayBtts": 0.4,
+            "recentBtts": 0.4,
+            "h2hOver15": 0.25,
+            "h2hCount": 4
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "15:00 (16:00)",
+              "home": "Everton",
+              "away": "Ipswich Town",
+              "homeScore": 1,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "17:30 (18:30)",
+              "home": "Tottenham",
+              "away": "Everton",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-06",
+              "time": "14:00 (15:00)",
+              "home": "Everton",
+              "away": "Manchester Utd",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-29",
+              "time": "15:00 (16:00)",
+              "home": "Bournemouth",
+              "away": "Everton",
+              "homeScore": 1,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-22",
+              "time": "15:00 (16:00)",
+              "home": "Everton",
+              "away": "Crystal Palace",
+              "homeScore": 2,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "12:30 (13:30)",
+              "home": "Tottenham",
+              "away": "Aston Villa",
+              "homeScore": 2,
+              "awayScore": 3,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Aston Villa",
+              "away": "Nottingham",
+              "homeScore": 1,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "17:30 (18:30)",
+              "home": "Hull City",
+              "away": "Aston Villa",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-31",
+              "time": "20:00 (21:00)",
+              "home": "Aston Villa",
+              "away": "Arsenal",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-23",
+              "time": "14:00 (15:00)",
+              "home": "Brighton",
+              "away": "Aston Villa",
+              "homeScore": 4,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "score": 40,
+          "passed": false,
+          "passedCount": 1,
+          "criteria": [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "h2h": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-01-18",
+              "time": "16:30 (17:30)",
+              "home": "Aston Villa",
+              "away": "Everton",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-09-13",
+              "time": "15:00 (16:00)",
+              "home": "Everton",
+              "away": "Aston Villa",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2025-2026 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2025-01-15",
+              "time": "19:30 (20:30)",
+              "home": "Everton",
+              "away": "Aston Villa",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2024-09-14",
+              "time": "17:30 (18:30)",
+              "home": "Aston Villa",
+              "away": "Everton",
+              "homeScore": 3,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2024-2025 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            ],
+            "h2h": "CSV"
+          },
+          "oddsConfiguration": {
+            "source": "therundown",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": true,
+            "rundownSportId": 11,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-12-30T14:26:16.524Z"
+          }
+        },
+        {
+          "fixtureId": null,
+          "leagueSlug": "premier-league",
+          "leagueName": "Premier League",
+          "apiLeagueId": 39,
+          "season": 2026,
+          "date": "2027-01-05",
+          "time": "19:30 (20:30)",
+          "home": "Nottingham",
+          "away": "Hull City",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "scheduled",
+          "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv",
+          "historyReady": true,
+          "preCriteria": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "preScore": 43.5,
+          "metrics": {
+            "homeAvg": 1.6,
+            "awayAvg": 1.2,
+            "hScored": 2,
+            "aScored": 4,
+            "homeOver15": 0.4,
+            "awayOver15": 0.6,
+            "homeBtts": 0.4,
+            "awayBtts": 0.4,
+            "recentBtts": 0.4,
+            "h2hOver15": 0,
+            "h2hCount": 0
+          },
+          "homeForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "17:30 (18:30)",
+              "home": "Nottingham",
+              "away": "Coventry City",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Aston Villa",
+              "away": "Nottingham",
+              "homeScore": 1,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "15:00 (16:00)",
+              "home": "Nottingham",
+              "away": "Tottenham",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-29",
+              "time": "12:30 (13:30)",
+              "home": "Liverpool",
+              "away": "Nottingham",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-22",
+              "time": "15:00 (16:00)",
+              "home": "Nottingham",
+              "away": "Leeds United",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "awayForm": [
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-19",
+              "time": "15:00 (16:00)",
+              "home": "Newcastle",
+              "away": "Hull City",
+              "homeScore": 2,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-12",
+              "time": "15:00 (16:00)",
+              "home": "Chelsea",
+              "away": "Hull City",
+              "homeScore": 2,
+              "awayScore": 2,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-09-05",
+              "time": "17:30 (18:30)",
+              "home": "Hull City",
+              "away": "Aston Villa",
+              "homeScore": 0,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-29",
+              "time": "15:00 (16:00)",
+              "home": "Coventry City",
+              "away": "Hull City",
+              "homeScore": 0,
+              "awayScore": 1,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            },
+            {
+              "fixtureId": null,
+              "leagueSlug": "premier-league",
+              "leagueName": "Premier League",
+              "apiLeagueId": 39,
+              "season": 2026,
+              "date": "2026-08-22",
+              "time": "12:30 (13:30)",
+              "home": "Hull City",
+              "away": "Manchester Utd",
+              "homeScore": 2,
+              "awayScore": 0,
+              "status": "finished",
+              "source": "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            }
+          ],
+          "score": 34.7,
+          "passed": false,
+          "passedCount": 1,
+          "criteria": [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "h2h": [],
+          "dataQuality": "limited",
+          "sources": {
+            "history": [
+              "CSV:2026-2027 Premier League Scores & Fixtures.csv"
+            ],
+            "h2h": "Ingen H2H-data"
+          },
+          "oddsConfiguration": {
+            "source": "therundown",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "rundownSupported": true,
+            "rundownSportId": 11,
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet"
+          },
+          "oddsStatus": "external-link",
+          "oddsSource": null,
+          "bookmaker": "Unibet",
+          "fallbackOddsUrl": "https://www.unibet.dk/betting/sports/filter/football",
+          "fallbackOddsLabel": "Find odds hos Unibet",
+          "odds": {
+            "available": false,
+            "status": "below-score-threshold",
+            "reason": "Kampens score er under grænsen på 80.",
+            "provider": "TheRundown",
+            "bookmaker": "Unibet",
+            "bookmakerId": 21,
+            "market": "Over 1,5 mål",
+            "fallbackUrl": "https://www.unibet.dk/betting/sports/filter/football",
+            "fallbackLabel": "Find odds hos Unibet",
+            "checkedAt": "2026-12-30T14:26:16.524Z"
           }
         }
       ]
@@ -22560,9 +23684,9 @@
     "bookmakerId": 21,
     "market": "Over 1,5 mål",
     "threshold": 80,
-    "totalMatches": 40,
+    "totalMatches": 42,
     "candidates": 3,
-    "belowThreshold": 37,
+    "belowThreshold": 39,
     "apiEligible": 3,
     "fallbackOnly": 0,
     "available": 0,
@@ -22573,6 +23697,6 @@
     "apiErrors": 0,
     "requests": 0,
     "cacheHits": 0,
-    "updatedAt": "2026-12-29T15:06:13.734Z"
+    "updatedAt": "2026-12-30T14:26:16.524Z"
   }
 }
